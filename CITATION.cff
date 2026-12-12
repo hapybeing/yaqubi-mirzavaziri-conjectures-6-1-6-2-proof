@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this proof or verification suite, please cite it as below."
+title: "Exact 2-adic Divisibility of k-Tuples of Partitions with Designated Summands Along 4n+3"
+type: article
+authors:
+  - family-names: "Kumar"
+    given-names: "Gaurang"
+date-released: "2026-12-13"
+version: "1.0.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/hapybeing/yaqubi-mirzavaziri-conjectures-6-1-6-2-proof"
+keywords:
+  - "partitions with designated summands"
+  - "k-tuples"
+  - "2-adic congruences"
+  - "eta-quotients"
+  - "number theory"
