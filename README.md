@@ -1,9 +1,11 @@
 # Exact $2$-adic Divisibility of $k$-Tuples of Partitions with Designated Summands Along $4n+3$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25150440.svg)](https://doi.org/10.5281/zenodo.25150440)
 [![Verify & Build PDF](https://github.com/hapybeing/yaqubi-mirzavaziri-conjectures-6-1-6-2-proof/actions/workflows/verify.yml/badge.svg)](https://github.com/hapybeing/yaqubi-mirzavaziri-conjectures-6-1-6-2-proof/actions/workflows/verify.yml)
 
 **Author:** Gaurang Kumar  
 **Date:** December 13, 2026  
+**Zenodo DOI:** [`10.5281/zenodo.25150440`](https://doi.org/10.5281/zenodo.25150440)  
 **Target Open Problems:** Conjectures 6.1 and 6.2 of Daniel Yaqubi and Madjid Mirzavaziri, *Partitions with designated summands: $k$-tuples and their congruences*, [`arXiv:2611.05623v2`](https://arxiv.org/abs/2611.05623) [math.NT] (November 28, 2026).
 
 ## Main Results
